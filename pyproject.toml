@@ -1,0 +1,16 @@
+[project]
+name = "devops-ai-assistance"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "langchain-google-genai>=2.1.9",
+    "langchain-mcp-adapters>=0.1.9",
+    "langgraph>=0.6.6",
+    "langgraph-supervisor>=0.0.29",
+    "nest-asyncio>=1.6.0",
+    "pygraphviz",
+    "python-dotenv>=1.1.1",
+    "streamlit>=1.48.1",
+]
