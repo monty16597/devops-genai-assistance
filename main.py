@@ -1,5 +1,6 @@
 import uuid
 from agent_controller import AgentController
+from langchain_core.messages import BaseMessage
 import asyncio
 
 supervisor = AgentController()
@@ -26,7 +27,7 @@ async def invoke():
         async for chunk in supervisor.astream_invoke({"messages": [{"role": "user", "content": prompt}]}, thread_id=thread_id):
             for key in chunk.keys():
                 if chunk.get(key).get("messages"):
-                    last_message = chunk.get(key).get("messages")[-1]
+                    last_message: BaseMessage = chunk.get(key).get("messages")[-1]
                     if isinstance(last_message.content, list):
                         print("================================== Ai Message ==================================")
                         print("Name: {}".format(last_message.name))
