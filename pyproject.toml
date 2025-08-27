@@ -12,5 +12,4 @@ dependencies = [
     "nest-asyncio>=1.6.0",
     "pygraphviz",
     "python-dotenv>=1.1.1",
-    "streamlit>=1.48.1",
 ]
